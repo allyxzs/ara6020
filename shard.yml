@@ -1,0 +1,10 @@
+name: ara6020
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Squares & Parks Curator — Organizer for square care mutual aid (ARA 6020, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6020:
+    main: src/main.cr
